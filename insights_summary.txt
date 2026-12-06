@@ -1,0 +1,14 @@
+HOSTEL COMPLAINT ANALYTICS - INSIGHTS SUMMARY
+============================================
+Total complaints analysed: 75
+Open / in-progress complaints: 42
+Unique complaint categories (set): 6
+Most reported category: Water
+Block with most complaints: B
+Average resolution time: 3.94 days
+Median resolution time: 3.00 days
+Resolution-time standard deviation (NumPy): 2.19 days
+
+Interpretation: Use the category and block charts to identify where
+maintenance attention is most needed. Review open cases regularly and
+prioritise urgent complaints to improve hostel services.

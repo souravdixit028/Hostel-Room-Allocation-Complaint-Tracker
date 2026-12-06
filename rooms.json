@@ -1,0 +1,89 @@
+[
+    {
+        "room_no": "A-101",
+        "block": "A",
+        "capacity": 3,
+        "occupants": [
+            "STU001",
+            "STU010",
+            "STU019"
+        ]
+    },
+    {
+        "room_no": "A-102",
+        "block": "A",
+        "capacity": 3,
+        "occupants": [
+            "STU002",
+            "STU011",
+            "STU020"
+        ]
+    },
+    {
+        "room_no": "A-103",
+        "block": "A",
+        "capacity": 2,
+        "occupants": [
+            "STU003",
+            "STU012"
+        ]
+    },
+    {
+        "room_no": "B-201",
+        "block": "B",
+        "capacity": 3,
+        "occupants": [
+            "STU004",
+            "STU013",
+            "STU022"
+        ]
+    },
+    {
+        "room_no": "B-202",
+        "block": "B",
+        "capacity": 3,
+        "occupants": [
+            "STU005",
+            "STU014",
+            "STU023"
+        ]
+    },
+    {
+        "room_no": "B-203",
+        "block": "B",
+        "capacity": 2,
+        "occupants": [
+            "STU006",
+            "STU015"
+        ]
+    },
+    {
+        "room_no": "C-301",
+        "block": "C",
+        "capacity": 3,
+        "occupants": [
+            "STU007",
+            "STU016",
+            "STU025"
+        ]
+    },
+    {
+        "room_no": "C-302",
+        "block": "C",
+        "capacity": 3,
+        "occupants": [
+            "STU008",
+            "STU017",
+            "STU026"
+        ]
+    },
+    {
+        "room_no": "C-303",
+        "block": "C",
+        "capacity": 2,
+        "occupants": [
+            "STU009",
+            "STU018"
+        ]
+    }
+]

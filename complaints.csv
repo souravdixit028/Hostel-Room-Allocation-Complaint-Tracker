@@ -1,0 +1,76 @@
+complaint_id,roll_no,category,description,priority,block,status,created_on,resolved_on
+CMP001,STU018,Water,Water supply issue,Low,A,In-Progress,2026-10-22,
+CMP002,STU008,Cleaning,Common area cleaning required,High,C,In-Progress,2026-08-29,
+CMP003,STU025,Water,Water supply issue,Medium,C,In-Progress,2026-09-01,
+CMP004,STU020,Cleaning,Common area cleaning required,Medium,B,In-Progress,2026-06-27,
+CMP005,STU041,Plumbing,Tap or washroom repair required,Low,A,Open,2026-09-20,
+CMP006,STU002,Cleaning,Common area cleaning required,Low,C,Resolved,2026-11-18,2026-11-21
+CMP007,STU073,Furniture,Desk or bed repair required,Low,B,In-Progress,2026-11-07,
+CMP008,STU026,Plumbing,Tap or washroom repair required,High,C,In-Progress,2026-08-12,
+CMP009,STU018,Internet,Wi-Fi connectivity issue,Medium,B,In-Progress,2026-08-23,
+CMP010,STU007,Water,Water supply issue,High,A,Resolved,2026-09-05,2026-09-12
+CMP011,STU016,Internet,Wi-Fi connectivity issue,Low,B,Open,2026-06-20,
+CMP012,STU026,Electrical,Light or fan needs attention,High,C,Open,2026-09-06,
+CMP013,STU017,Water,Water supply issue,Medium,C,Resolved,2026-09-05,2026-09-09
+CMP014,STU039,Internet,Wi-Fi connectivity issue,High,B,In-Progress,2026-08-24,
+CMP015,STU039,Plumbing,Tap or washroom repair required,Low,A,Open,2026-09-23,
+CMP016,STU057,Electrical,Light or fan needs attention,High,A,Resolved,2026-10-30,2026-11-07
+CMP017,STU060,Cleaning,Common area cleaning required,High,A,Resolved,2026-10-23,2026-10-24
+CMP018,STU019,Electrical,Light or fan needs attention,Medium,C,Resolved,2026-09-17,2026-09-22
+CMP019,STU035,Water,Water supply issue,High,C,Open,2026-06-19,
+CMP020,STU044,Electrical,Light or fan needs attention,High,C,Resolved,2026-06-26,2026-07-04
+CMP021,STU054,Electrical,Light or fan needs attention,Low,B,In-Progress,2026-07-11,
+CMP022,STU069,Electrical,Light or fan needs attention,Low,A,In-Progress,2026-08-04,
+CMP023,STU025,Water,Water supply issue,Medium,A,Resolved,2026-07-23,2026-07-26
+CMP024,STU014,Electrical,Light or fan needs attention,High,C,Resolved,2026-07-22,2026-07-26
+CMP025,STU074,Electrical,Light or fan needs attention,High,B,Resolved,2026-08-28,2026-08-31
+CMP026,STU006,Plumbing,Tap or washroom repair required,Medium,C,Open,2026-07-02,
+CMP027,STU052,Internet,Wi-Fi connectivity issue,Low,C,Resolved,2026-11-07,2026-11-12
+CMP028,STU068,Electrical,Light or fan needs attention,Low,A,In-Progress,2026-07-03,
+CMP029,STU050,Cleaning,Common area cleaning required,High,C,Open,2026-08-16,
+CMP030,STU005,Furniture,Desk or bed repair required,Low,B,Resolved,2026-07-12,2026-07-18
+CMP031,STU026,Furniture,Desk or bed repair required,Medium,A,In-Progress,2026-08-04,
+CMP032,STU063,Internet,Wi-Fi connectivity issue,Low,B,In-Progress,2026-07-16,
+CMP033,STU005,Electrical,Light or fan needs attention,Low,B,In-Progress,2026-07-22,
+CMP034,STU049,Internet,Wi-Fi connectivity issue,Low,B,Open,2026-08-10,
+CMP035,STU059,Internet,Wi-Fi connectivity issue,High,B,Resolved,2026-11-20,2026-11-26
+CMP036,STU023,Electrical,Light or fan needs attention,High,A,Resolved,2026-09-28,2026-09-30
+CMP037,STU050,Cleaning,Common area cleaning required,Low,B,Resolved,2026-10-05,2026-10-06
+CMP038,STU017,Electrical,Light or fan needs attention,Medium,B,Open,2026-08-02,
+CMP039,STU057,Electrical,Light or fan needs attention,Medium,B,In-Progress,2026-07-21,
+CMP040,STU051,Water,Water supply issue,Low,A,Resolved,2026-07-28,2026-08-02
+CMP041,STU030,Internet,Wi-Fi connectivity issue,Medium,C,In-Progress,2026-11-20,
+CMP042,STU063,Electrical,Light or fan needs attention,Medium,B,Resolved,2026-06-17,2026-06-18
+CMP043,STU047,Water,Water supply issue,Medium,A,Resolved,2026-09-07,2026-09-10
+CMP044,STU013,Plumbing,Tap or washroom repair required,High,B,Resolved,2026-09-25,2026-10-02
+CMP045,STU059,Electrical,Light or fan needs attention,Medium,B,Open,2026-10-20,
+CMP046,STU069,Furniture,Desk or bed repair required,High,B,Resolved,2026-07-16,2026-07-20
+CMP047,STU048,Water,Water supply issue,High,C,Resolved,2026-09-19,2026-09-20
+CMP048,STU021,Electrical,Light or fan needs attention,High,A,Open,2026-06-07,
+CMP049,STU071,Internet,Wi-Fi connectivity issue,High,C,Resolved,2026-08-16,2026-08-20
+CMP050,STU007,Water,Water supply issue,High,A,Open,2026-06-26,
+CMP051,STU064,Furniture,Desk or bed repair required,Medium,A,Resolved,2026-07-04,2026-07-12
+CMP052,STU055,Plumbing,Tap or washroom repair required,Medium,A,Open,2026-07-21,
+CMP053,STU073,Plumbing,Tap or washroom repair required,Medium,A,Resolved,2026-09-03,2026-09-05
+CMP054,STU042,Water,Water supply issue,Low,A,Open,2026-06-05,
+CMP055,STU053,Cleaning,Common area cleaning required,Low,C,Resolved,2026-08-01,2026-08-04
+CMP056,STU075,Plumbing,Tap or washroom repair required,Medium,B,Open,2026-08-25,
+CMP057,STU074,Water,Water supply issue,Medium,B,In-Progress,2026-09-10,
+CMP058,STU019,Cleaning,Common area cleaning required,High,A,Resolved,2026-10-14,2026-10-17
+CMP059,STU033,Furniture,Desk or bed repair required,Low,B,Resolved,2026-07-01,2026-07-04
+CMP060,STU014,Furniture,Desk or bed repair required,Low,B,Open,2026-10-29,
+CMP061,STU039,Water,Water supply issue,Low,C,Resolved,2026-09-13,2026-09-14
+CMP062,STU008,Plumbing,Tap or washroom repair required,High,C,Resolved,2026-10-10,2026-10-17
+CMP063,STU023,Cleaning,Common area cleaning required,Low,C,Open,2026-11-08,
+CMP064,STU007,Water,Water supply issue,Medium,B,Resolved,2026-08-21,2026-08-24
+CMP065,STU068,Water,Water supply issue,Medium,C,Open,2026-10-11,
+CMP066,STU002,Plumbing,Tap or washroom repair required,Medium,B,Resolved,2026-08-02,2026-08-05
+CMP067,STU057,Water,Water supply issue,Medium,A,Open,2026-11-22,
+CMP068,STU005,Furniture,Desk or bed repair required,High,C,In-Progress,2026-11-22,
+CMP069,STU010,Cleaning,Common area cleaning required,Medium,B,Open,2026-10-06,
+CMP070,STU011,Internet,Wi-Fi connectivity issue,Medium,B,Resolved,2026-08-26,2026-08-27
+CMP071,STU028,Cleaning,Common area cleaning required,Low,C,In-Progress,2026-07-31,
+CMP072,STU035,Plumbing,Tap or washroom repair required,High,A,Resolved,2026-07-08,2026-07-13
+CMP073,STU004,Water,Water supply issue,Low,C,In-Progress,2026-07-10,
+CMP074,STU037,Furniture,Desk or bed repair required,Medium,C,In-Progress,2026-11-22,
+CMP075,STU066,Cleaning,Common area cleaning required,High,A,In-Progress,2026-07-11,
